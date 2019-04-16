@@ -42,3 +42,8 @@ There were two things I've taken away from Halliday, that I have kept in mind wi
 
 > "None of these units — melodic line (or ‘tone group’), foot (or ‘rhythm group’), syllable or phoneme — has clearly identiﬁable boundaries, some deﬁnite point in time where it begins and ends. Nevertheless, we can hear the patterns that are being created by the spoken voice." - (Page 5, Halliday and Matthiessen, Introduction to Functional Grammar)
 
+What Halliday is saying, is that syllables and other phonetic characteristics of writing are subjective. When we are looking for metrics or objective attributes in writing, we must keep subjectivity in mind.
+
+### Looking Ahead
+
+This project has come a long way and I am excited to see more applications of the project. I'd like to acknowledge Dr. Joseph Glaser for the resources he's given me. Dr. Shannon Samson at Texas Tech University for exposing me to the material And Dr. Jennifer Nish for suggesting I try developing this prototype. 
