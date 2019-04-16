@@ -11,7 +11,7 @@ I decided to calculate the breath units from each sentence of the original assig
 
 In paragraph two of the original document, there are three noticeable spikes near sentence 2, 5, and 10. 
 
-![Figure 1. Data from Paragraph 2, Original Style Artifact](../media/styleArtifact0.PNG)
+![Figure 1. Data from Paragraph 2, Original Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact0.PNG?raw=true)
 
 By expanding the sentence, we notice a smoother transition from sentence 9 to sentence 11.
 
