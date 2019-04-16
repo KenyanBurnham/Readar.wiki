@@ -11,12 +11,12 @@ I decided to calculate the breath units from each sentence of the original assig
 
 In paragraph two of the original document, there are three noticeable spikes near sentence 2, 5, and 10. 
 
-![Figure 1. Data from Paragraph 2, Original Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact0.png)
+![Figure 1. Data from Paragraph 2, Original Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact0.PNG)
 
 By expanding the sentence, we notice a smoother transition from sentence 9 to sentence 11.
 
-![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact1.png)
+![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact1.PNG)
 
 By reducing the size of sentence 2 and sentence 5, we notice a smoother (but still bumpy) transition between the opening of the paragraph to the middle of the body. After both revisions, the graph has a sinusoidal-like shape that gives the writer an idea of the variety of meter over the length of the paragraph. 
 
-![Figure 3. Data from Paragraph 2, Final Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact2.png)
+![Figure 3. Data from Paragraph 2, Final Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/media/styleArtifact2.PNG)
