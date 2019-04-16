@@ -15,8 +15,8 @@ In paragraph two of the original document, there are three noticeable spikes nea
 
 By expanding the sentence, we notice a smoother transition from sentence 9 to sentence 11.
 
-![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](/media/styleArtifact1.PNG)
+![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact1.PNG?raw=true)
 
 By reducing the size of sentence 2 and sentence 5, we notice a smoother (but still bumpy) transition between the opening of the paragraph to the middle of the body. After both revisions, the graph has a sinusoidal-like shape that gives the writer an idea of the variety of meter over the length of the paragraph. 
 
-![Figure 3. Data from Paragraph 2, Final Revision of Style Artifact](/media/styleArtifact2.PNG)
+![Figure 3. Data from Paragraph 2, Final Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact2.PNG?raw=true)
