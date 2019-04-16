@@ -10,13 +10,14 @@ I used this concept to analyze a "style artifact". This artifact was an assignme
 I decided to calculate the breath units from each sentence of the original assignment, and every major revision I made. I took the word count and syllable count of each sentence and made an excel spreadsheet of the data. I then graphed the data to get a visual representation of the body of the document.  
 
 In paragraph two of the original document, there are three noticeable spikes near sentence 2, 5, and 10. 
-
-![Figure 1. Data from Paragraph 2, Original Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact0.PNG?raw=true)
-
+<br>
+![Figure 1. Data from Paragraph 2, Original Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact1.PNG?raw=true)
+<br>
 By expanding the sentence, we notice a smoother transition from sentence 9 to sentence 11.
-
-![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact1.PNG?raw=true)
-
+<br>
+![Figure 2. Data from Paragraph 2, First Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact0.PNG?raw=true)
+<br>
 By reducing the size of sentence 2 and sentence 5, we notice a smoother (but still bumpy) transition between the opening of the paragraph to the middle of the body. After both revisions, the graph has a sinusoidal-like shape that gives the writer an idea of the variety of meter over the length of the paragraph. 
-
+<br>
 ![Figure 3. Data from Paragraph 2, Final Revision of Style Artifact](https://github.com/KenyanBurnham/Readar/blob/master/media/styleArtifact2.PNG?raw=true)
+<br>
