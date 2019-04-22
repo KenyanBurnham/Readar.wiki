@@ -46,4 +46,4 @@ What Halliday is saying, is that syllables and other phonetic characteristics of
 
 ### Looking Ahead
 
-This project has come a long way and I am excited to see more applications of the project. I'd like to acknowledge Dr. Joseph Glaser for the resources he's given me. Dr. Shannon Samson at Texas Tech University for exposing me to the material And Dr. Jennifer Nish for suggesting I try developing this prototype. 
+This project has come a long way and I am excited to see more applications of the project. I'd like to acknowledge Dr. Joseph Glaser for the resources he's given me. Dr. Shannon Samson at Texas Tech University for exposing me to the material. And Dr. Jennifer Nish for encouraging me to develop this prototype. 
